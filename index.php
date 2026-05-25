@@ -1763,7 +1763,6 @@ document.querySelectorAll('.odometer').forEach(el => odometerObserver.observe(el
     });
 })();
 
-/* ── 18. VIDEO MODAL CONTROL ────────────────────────────────────────────── */
 (function() {
     const vModal = document.getElementById('videoModal');
     const iframe = document.getElementById('promoVideo');
@@ -1776,15 +1775,13 @@ document.querySelectorAll('.odometer').forEach(el => odometerObserver.observe(el
     vModal.addEventListener('hidden.bs.modal', () => post('pauseVideo'));
 })();
 
-/* ── 19. AOS INIT ───────────────────────────────────────────────────────── */
 AOS.init({ duration: 850, once: true, offset: 60, easing: 'ease-out-quart' });
 
-/* ── UTILITY: show message ─────────────────────────────────────────────── */
 function showMsg(el, colorClass, iconClass, text) {
     el.style.display = 'block';
     el.className     = colorClass;
     el.innerHTML     = `<i class="${iconClass} me-1"></i>${text}`;
 }
 </script>
-// updated
+
 <?php include 'includes/footer.php'; ?>
